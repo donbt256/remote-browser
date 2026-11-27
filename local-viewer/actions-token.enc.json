@@ -3,7 +3,7 @@
   "kdf": "PBKDF2-SHA-256",
   "iterations": 1000000,
   "cipher": "AES-256-GCM",
-  "salt": "MTYBhRVSKQsCKmBDJRncbw==",
-  "iv": "qqnCdNDo5Vsrb1fO",
-  "ciphertext": "hDewcsgBMbobdj9U1ZctPwUfKeikqBfYB3rRDLXbqyuDc2jSxJ+dfh2LR1nHwrbqrkS71q86xUsiSUw8l8ez9rbkPwafOUkA9Py7N4O5dx2y8PYwPp4rvbCFPM4pcO85vqRAyLNQFUYB9ceTNw=="
+  "salt": "i30uNdNsU8MlfhdCK6glUA==",
+  "iv": "5P1YnOc9SeFcGs1t",
+  "ciphertext": "vfsL7IVqsKA1lCdgKIIaUwsNn4HWzjUc9Kxov5aVqOQdf8tdAWmU6694y8B8SLAKbG0h2/GAy4EykMB8rxzHTIEjqOgjU/r4FwWae3V+gZ48h5anHKEjlIVuEbGESp4ba8z2qk6faNDL+zv5/Q=="
 }
